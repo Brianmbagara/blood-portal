@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NBMTS - National Blood Management System",
+  "description": "A secure, transparent, and auditable digital ecosystem to eliminate blood shortages and fraud in blood donation, storage, and usage across medical facilities.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
